@@ -1,0 +1,23 @@
+{
+  "name": "peel-rect",
+  "version": "1.0.0",
+  "description": "Move a 2x2 sticker on an 8x8 canvas: the vacated cells reveal the layer underneath, and the dirty region is the closed bounding rectangle wrapped around the old and new cells.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/demo.js",
+    "verify": "node --test && node bin/demo.js"
+  },
+  "keywords": [
+    "sticker",
+    "canvas",
+    "dirty-rect",
+    "layer",
+    "peel"
+  ],
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  }
+}
